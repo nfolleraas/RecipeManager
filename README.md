@@ -1,2 +1,2 @@
 # RecipeManager
-A school asignment turned home project
+A school assignment turned home project
